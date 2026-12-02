@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis."
+title: "AI-based Anticancer Drug Response Prediction for Breast Cancer using Multi-Omics Data"
+authors:
+  - family-names: "Sankaran Shreenivasan"
+    given-names: "Yuktha"
+date-released: 2026-12-01
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "AI-based Anticancer Drug Response Prediction for Breast Cancer using Multi-Omics Data"
+  authors:
+    - family-names: "Sankaran Shreenivasan"
+      given-names: "Yuktha"
+  institution:
+    name: "Liverpool John Moores University"
+  thesis-type: "MSc Data Science thesis"
+  year: 2026

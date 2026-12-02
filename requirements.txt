@@ -1,0 +1,11 @@
+# Versions recorded in the clean run of 1 December 2026 (notebook Section 27, run_record.json)
+# Python 3.13.18, Google Colab high-memory CPU runtime (8 cores)
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+scipy==1.16.3
+xgboost==3.4.1
+shap==0.54.1
+lifelines==0.30.3
+matplotlib==3.10.0
+openpyxl==3.1.5

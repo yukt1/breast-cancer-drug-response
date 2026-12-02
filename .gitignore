@@ -1,0 +1,15 @@
+# Raw input data are not redistributed (size and licence terms); see data/README.md
+data/*
+!data/README.md
+*.tsv.gz
+*.xlsx
+
+# Results archive is attached to the GitHub Release, not committed
+results/*
+!results/README.md
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
